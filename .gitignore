@@ -1,0 +1,13 @@
+.venv/
+.private/
+build/
+dist/
+__pycache__/
+*.egg-info/
+*.jsonl
+*.jsonl.gz
+*.sqlite*
+.env*
+*.gguf
+*.safetensors
+.DS_Store

@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=77.0.3"]
+build-backend = "setuptools.build_meta"
+
+[project]
+license = "Apache-2.0"
+license-files = ["LICENSE", "NOTICE", "LICENSE-SCOPE.md", "CC-BY-4.0.txt", "THIRD_PARTY_NOTICES.md"]
+name = "mai-adaptive-runtime"
+version = "0.7.0rc1"
+requires-python = ">=3.10"
+description = "Local task planning, resource-aware model routing and checked document workflows"
+authors = [{name = "Zeyuan Kang"}]
+dependencies = ["psutil>=6,<8"]
+
+[project.scripts]
+mai = "mai.__main__:main"
+
+[project.optional-dependencies]
+document = ["Pillow>=13,<14"]
+plugins = ["jsonschema>=4.18,<5"]
+guest = ["wasmtime==51.0.0"]
+
+[tool.setuptools.packages.find]
+where = ["src"]

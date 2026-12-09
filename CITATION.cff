@@ -1,0 +1,8 @@
+cff-version: 1.2.0
+message: "Cite this research draft with its revision. The title is provisional."
+title: "Modular Adaptive Intelligence: A Resource-Constrained Architecture for General and Embedded AI Systems"
+type: software
+authors:
+  - family-names: Kang
+    given-names: Zeyuan
+version: "0.7.0rc1"
